@@ -1,15 +1,16 @@
 # Background & Key References
 
 This project is primarily inspired by and grounded in the following two research papers.
-They are highly recommended for understanding the fundamentals of Post-Quantum Cryptography (PQC) and its relevance to UAV systems.
+They are useful resources for understanding Post-Quantum Cryptography (PQC) and its application to UAV systems.
 
-> If you do not wish to read the full papers (although you should), you can safely follow the concise summaries provided below to get the required conceptual clarity.
+> If you do not wish to read the full papers (although you should), you can follow the concise summaries below to get the required conceptual clarity.
 
 ---
 
 ## Paper 1: A Survey of Post-Quantum Cryptography: Start of a New Race (2023)
 
-**Link:** https://www.mdpi.com/2410-387X/7/1/6
+**Google Scholar link:**  
+https://scholar.google.com/scholar?q=A+Survey+of+Post-Quantum+Cryptography%3A+Start+of+a+New+Race
 
 ### Key Points & Outcomes
 
@@ -28,7 +29,8 @@ They are highly recommended for understanding the fundamentals of Post-Quantum C
 
 ## Paper 2: Future-Proofing Security for UAVs With Post-Quantum Cryptography: A Review
 
-**Link:** https://ieeexplore.ieee.org/document/10119247
+**Google Scholar link:**  
+https://scholar.google.com/scholar?q=Future-Proofing+Security+for+UAVs+With+Post-Quantum+Cryptography%3A+A+Review
 
 ### Key Points & Outcomes
 
@@ -47,7 +49,7 @@ They are highly recommended for understanding the fundamentals of Post-Quantum C
 
 ## How These Papers Help This Project
 
-- Paper 1 provides the **cryptographic foundation** and explains why PQC is necessary and which algorithms are viable.
+- Paper 1 provides the **cryptographic foundation** and explains why PQC is needed and which algorithms are viable.
 - Paper 2 applies PQC concepts specifically to **UAV systems**, highlighting constraints, threats, and design considerations.
 - Together, they justify:
   - Using PQC for key exchange and digital signatures
